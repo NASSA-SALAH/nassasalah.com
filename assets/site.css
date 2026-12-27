@@ -84,6 +84,7 @@ header .mnav a{color:#F3EBDD!important;padding:15px 0;border-bottom:1px solid rg
 .mnav-ov{position:fixed;inset:0;z-index:190;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .3s}
 .mnav-t:checked~.mnav{transform:none}
 .mnav-t:checked~.mnav-ov{display:block;opacity:1;pointer-events:auto}
+body:has(#mnav:checked) .mbar{display:none!important}
 .hero-bg{background-image:none!important;background-color:#0B231C!important}
 #top{display:block!important;min-height:0!important}
 #top>div{padding:34px 20px 0!important}

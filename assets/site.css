@@ -21,14 +21,14 @@ a{color:#E3C07A;text-decoration:none}a:hover{color:#F4DDA6}
 .card-img{transition:transform .6s ease}.card:hover .card-img{transform:scale(1.05)}
 .tab{transition:background .25s,color .25s,border-color .25s}
 details summary{list-style:none;cursor:pointer}details summary::-webkit-details-marker{display:none}details[open] .plus{transform:rotate(45deg)}
-.mbar{display:none}@media (max-width:720px){.mbar{display:flex}}
+.mbar{display:none}@media (max-width:720px),(max-height:500px) and (orientation:landscape) and (pointer:coarse){.mbar{display:flex}}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}}.rise{animation:rise .9s ease both}
 @media (prefers-reduced-motion:reduce){.rise{animation:none}.card-img{transition:none}}
 .ticker{overflow:hidden;white-space:nowrap}.ticker-track{display:inline-flex;animation:tick 45s linear infinite}.ticker:hover .ticker-track{animation-play-state:paused}@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.ticker-track{animation:none}}
 
-@media (min-width:761px) and (max-width:1240px){header nav{gap:16px!important;font-size:14px!important}header a[href="#top"] span{font-size:22px!important}header>div{gap:14px!important;padding:12px 24px!important}}
-@media (min-width:761px) and (max-width:1100px){header a[href="#telecharger"]{display:none!important}}
-@media (max-width:760px){
+@media (min-width:761px) and (max-width:1240px) and (min-height:501px),(min-width:761px) and (max-width:1240px) and (pointer:fine){header nav{gap:16px!important;font-size:14px!important}header a[href="#top"] span{font-size:22px!important}header>div{gap:14px!important;padding:12px 24px!important}}
+@media (min-width:761px) and (max-width:1100px) and (min-height:501px),(min-width:761px) and (max-width:1100px) and (pointer:fine){header a[href="#telecharger"]{display:none!important}}
+@media (max-width:760px),(max-height:500px) and (orientation:landscape) and (pointer:coarse){
 header nav{display:none!important}
 header>div{padding:10px 16px!important;gap:10px!important}
 header a[href="#top"] span{font-size:19px!important}
@@ -64,9 +64,9 @@ h2[style*="font-size:66px"]{font-size:40px!important}
 .hero-bg{background-image:linear-gradient(180deg,rgba(7,24,19,.72) 0%,rgba(7,24,19,.86) 100%),url(/assets/d50b6666706f.jpg)!important}
 .quote-bg{background-image:linear-gradient(180deg,rgba(7,24,19,.78) 0%,rgba(7,24,19,.9) 100%),url(/assets/8e29b02d95bf.jpg)!important}
 }
-@media (max-width:760px){.hero-bg{background-image:linear-gradient(180deg,rgba(7,24,19,.82) 0%,rgba(7,24,19,.55) 40%,rgba(7,24,19,.12) 72%,rgba(7,24,19,.3) 100%),url(/assets/d50b6666706f.jpg)!important;background-position:64% bottom!important}#top{min-height:900px!important;align-items:flex-start!important}#top>div{padding-top:44px!important}#top p,#top .rise>span{text-shadow:0 1px 8px rgba(0,0,0,.6)}#top .rise>span:last-child{order:4}#top .rise>div{order:5;flex-wrap:nowrap!important;gap:10px!important}#top .rise>div>a{flex:1 1 0;min-width:0;padding:10px 8px!important;gap:8px!important;justify-content:center}#top .rise>div>a span[style*="font-size:19px"]{font-size:17px!important}}
+@media (max-width:760px),(max-height:500px) and (orientation:landscape) and (pointer:coarse){.hero-bg{background-image:linear-gradient(180deg,rgba(7,24,19,.82) 0%,rgba(7,24,19,.55) 40%,rgba(7,24,19,.12) 72%,rgba(7,24,19,.3) 100%),url(/assets/d50b6666706f.jpg)!important;background-position:64% bottom!important}#top{min-height:900px!important;align-items:flex-start!important}#top>div{padding-top:44px!important}#top p,#top .rise>span{text-shadow:0 1px 8px rgba(0,0,0,.6)}#top .rise>span:last-child{order:4}#top .rise>div{order:5;flex-wrap:nowrap!important;gap:10px!important}#top .rise>div>a{flex:1 1 0;min-width:0;padding:10px 8px!important;gap:8px!important;justify-content:center}#top .rise>div>a span[style*="font-size:19px"]{font-size:17px!important}}
 .mnav-t,.mnav-ov,.mnav-b,.mnav-x,.mhero{display:none}
-@media (max-width:760px){
+@media (max-width:760px),(max-height:500px) and (orientation:landscape) and (pointer:coarse){
 .mnav-t{position:absolute;opacity:0;pointer-events:none}
 header{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:#0B231C!important}
 header>div{flex-wrap:nowrap!important;padding:10px 14px!important;gap:8px!important}
@@ -107,7 +107,7 @@ footer>div:first-child>div:not(:first-child){font-size:13.5px}
 #telecharger div:has(>a[href*="apps.apple"])>a{flex:1 1 0;min-width:0;max-width:175px;padding:10px 8px!important;gap:8px!important;justify-content:center}
 #telecharger div:has(>a[href*="apps.apple"])>a span[style*="font-size:19px"]{font-size:17px!important}
 }
-@media (max-width:760px){
+@media (max-width:760px),(max-height:500px) and (orientation:landscape) and (pointer:coarse){
 html,body{overflow-x:hidden}
 header .mnav{width:62vw!important;max-width:250px!important;padding:80px 22px 26px!important;font-size:19px!important;visibility:hidden;transition:transform .3s ease,visibility 0s linear .3s!important}
 .mnav-t:checked~.mnav{visibility:visible;transition:transform .3s ease!important}
@@ -116,4 +116,15 @@ header .mnav{width:62vw!important;max-width:250px!important;padding:80px 22px 26
 #top{min-height:780px!important}
 #top>div{padding:30px 20px 0!important}
 #top p,#top .rise>span{text-shadow:0 1px 6px rgba(0,0,0,.55)!important}
+}
+@media (max-height:500px) and (orientation:landscape) and (pointer:coarse){
+.hero-bg{background:linear-gradient(90deg,rgba(7,24,19,.95) 0%,rgba(7,24,19,.88) 38%,rgba(7,24,19,.35) 50%,rgba(7,24,19,0) 58%),url(/assets/d50b6666706f.jpg) 15vw 100%/100% auto no-repeat,#5a3a1c!important}
+#top{min-height:calc(100svh - 64px)!important;min-height:calc(100vh - 64px)!important}
+#top>div{padding:18px 20px 70px!important;max-width:46%!important;margin:0!important}
+#top h1{font-size:34px!important;line-height:1.08!important;margin-bottom:10px!important}
+#top p{font-size:14px!important;line-height:1.45!important;margin-bottom:8px!important}
+#top .rise>span{font-size:11px!important}
+#top .rise{gap:10px!important}
+#top .rise>*:last-child{display:none!important}
+#top .rise>div:has(a){display:none!important}
 }

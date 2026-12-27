@@ -107,3 +107,13 @@ footer>div:first-child>div:not(:first-child){font-size:13.5px}
 #telecharger div:has(>a[href*="apps.apple"])>a{flex:1 1 0;min-width:0;max-width:175px;padding:10px 8px!important;gap:8px!important;justify-content:center}
 #telecharger div:has(>a[href*="apps.apple"])>a span[style*="font-size:19px"]{font-size:17px!important}
 }
+@media (max-width:760px){
+html,body{overflow-x:hidden}
+header .mnav{width:62vw!important;max-width:250px!important;padding:80px 22px 26px!important;font-size:19px!important;visibility:hidden;transition:transform .3s ease,visibility 0s linear .3s!important}
+.mnav-t:checked~.mnav{visibility:visible;transition:transform .3s ease!important}
+.mhero{display:none!important}
+.hero-bg{background-image:linear-gradient(180deg,rgba(7,24,19,.88) 0%,rgba(7,24,19,.7) 32%,rgba(7,24,19,.15) 58%,rgba(7,24,19,0) 75%,rgba(7,24,19,.25) 100%),url(/assets/d50b6666706f.jpg)!important;background-size:cover!important;background-position:62% bottom!important}
+#top{min-height:780px!important}
+#top>div{padding:30px 20px 0!important}
+#top p,#top .rise>span{text-shadow:0 1px 6px rgba(0,0,0,.55)!important}
+}

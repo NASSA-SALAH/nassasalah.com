@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://nassasalah.com/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://nassasalah.com/en/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://nassasalah.com/mentions-legales.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://nassasalah.com/en/legal-notice.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://nassasalah.com/confidentialite.html</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://nassasalah.com/en/privacy.html</loc><lastmod>2026-12-27</lastmod></url>
-</urlset>
+<url><loc>https://nassasalah.com/blog/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url><url><loc>https://nassasalah.com/blog/apprendre-la-priere-a-son-enfant.html</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority><image:image><image:loc>https://nassasalah.com/assets/blog-famille-terrasse.jpg</image:loc></image:image><image:image><image:loc>https://nassasalah.com/assets/c2d697e829c1.jpg</image:loc></image:image><image:image><image:loc>https://nassasalah.com/assets/2fd31de6b059.jpg</image:loc></image:image><image:image><image:loc>https://nassasalah.com/assets/2a30c30403c5.jpg</image:loc></image:image><image:image><image:loc>https://nassasalah.com/assets/571a48ad8e00.jpg</image:loc></image:image><image:image><image:loc>https://nassasalah.com/assets/8e29b02d95bf.jpg</image:loc></image:image><image:image><image:loc>https://nassasalah.com/assets/9947bc783568.jpg</image:loc></image:image><image:image><image:loc>https://nassasalah.com/assets/daa8fb9e5a53.jpg</image:loc></image:image></url></urlset>

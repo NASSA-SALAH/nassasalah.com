@@ -10,7 +10,7 @@ PLAY = 'https://play.google.com/store/apps/details?id=com.nassasalah.app'
 SOCIAL = [('YouTube', 'https://www.youtube.com/@NASSASALAH'), ('TikTok', 'https://www.tiktok.com/@nassa.salah'),
           ('Instagram', 'https://www.instagram.com/nassasalah/'), ('Facebook', 'https://www.facebook.com/profile.php?id=61597904997088')]
 LOGO = '/assets/787bbc9d5331.png'
-V = '?v=1'
+V = '?v=2'
 MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre']
 
 def dims(src):

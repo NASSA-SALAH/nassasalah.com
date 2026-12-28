@@ -1,0 +1,90 @@
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url(/assets/fonts/cormorant-garamond-latin-500-italic.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/inter-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/inter-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/inter-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/inter-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Baloo 2';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/baloo-2-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Baloo 2';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/baloo-2-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Baloo 2';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/baloo-2-latin-800-normal.woff2) format('woff2')}
+:root{--vert:#0B231C;--vert2:#12352a;--or:#E3C07A;--or2:#C9A24B;--creme:#FFF7E4;--creme2:#F3EBDD;--texte:#1d2b25;--gris:#5b6b64}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--texte);background:var(--creme);line-height:1.7;font-size:18px;-webkit-font-smoothing:antialiased}
+a{color:var(--vert2)}
+img{max-width:100%;height:auto;display:block}
+.top{background:var(--vert);position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(227,192,122,.25)}
+.top .in{max-width:1180px;margin:0 auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:42px;height:42px;border-radius:50%}
+.brand span{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:24px;letter-spacing:.14em;color:var(--or)}
+.top nav{display:flex;gap:22px;align-items:center}
+.top nav a{color:#fff;text-decoration:none;font-size:15px;font-weight:500}
+.top nav a.cta{background:var(--or);color:var(--vert);padding:9px 18px;border-radius:99px;font-weight:700}
+.hero{background:var(--vert);color:#fff}
+.hero .in{max-width:860px;margin:0 auto;padding:34px 22px 0}
+.crumbs{font-size:14px;color:rgba(255,255,255,.65)}
+.crumbs a{color:rgba(255,255,255,.8);text-decoration:none}
+.kicker{display:inline-block;margin-top:18px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--or);font-weight:600}
+h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(36px,5vw,58px);line-height:1.08;margin:10px 0 16px}
+h1 em{color:var(--or);font-style:italic}
+.lead{font-size:20px;color:rgba(255,255,255,.88);margin:0 0 18px}
+.meta{font-size:14px;color:rgba(255,255,255,.6);padding-bottom:28px}
+.cover{max-width:1080px;margin:0 auto;padding:0 22px;transform:translateY(0)}
+.cover img{border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.25);aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:-90px;position:relative}
+.wrap{max-width:780px;margin:0 auto;padding:130px 22px 40px}
+.wrap h2{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(30px,3.6vw,40px);line-height:1.15;color:var(--vert);margin:56px 0 14px}
+.wrap h2 em{color:var(--or2);font-style:italic}
+.wrap h3{font-size:21px;color:var(--vert);margin:30px 0 8px}
+.wrap p,.wrap li{text-align:justify;hyphens:auto}
+.wrap ul,.wrap ol{padding-left:24px}
+.wrap li{margin:6px 0}
+.sommaire{background:#fff;border:1px solid var(--creme2);border-radius:18px;padding:20px 26px;margin:0 0 30px}
+.sommaire strong{font-family:'Baloo 2',sans-serif;color:var(--vert);font-size:19px}
+.sommaire ol{margin:8px 0 0}
+.sommaire li{text-align:left}
+.sommaire a{text-decoration:none}
+figure{margin:30px 0}
+figure img{border-radius:18px;width:100%}
+figcaption{font-size:14px;color:var(--gris);text-align:center;margin-top:8px}
+.note{background:var(--vert);color:#fff;border-radius:18px;padding:22px 26px;margin:28px 0}
+.note b{color:var(--or)}
+.hadith{border-left:4px solid var(--or);background:#fff;padding:16px 22px;border-radius:0 14px 14px 0;font-style:italic;margin:24px 0}
+.famille{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px 0}
+.famille figure{margin:0;background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--creme2)}
+.famille img{aspect-ratio:4/3;object-fit:cover;border-radius:0}
+.famille figcaption{text-align:left;padding:12px 14px;font-size:15px;color:var(--texte)}
+.famille b{display:block;font-family:'Baloo 2',sans-serif;color:var(--vert);font-size:19px}
+.appli{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:center;background:#fff;border-radius:22px;padding:26px;border:1px solid var(--creme2);margin:30px 0}
+.appli img{border-radius:24px;box-shadow:0 12px 30px rgba(0,0,0,.15)}
+.appli h3{margin-top:0}
+.badges{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+.badges a{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff;text-decoration:none;border-radius:12px;padding:9px 16px;font-size:14px;line-height:1.2}
+.badges a b{display:block;font-size:17px}
+.btn{display:inline-block;background:var(--or);color:var(--vert);font-weight:700;text-decoration:none;padding:14px 26px;border-radius:99px;margin-top:10px}
+.faq details{background:#fff;border:1px solid var(--creme2);border-radius:14px;padding:14px 20px;margin:10px 0}
+.faq summary{font-weight:600;cursor:pointer;color:var(--vert)}
+.social{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.social a{background:var(--vert);color:#fff;text-decoration:none;border-radius:99px;padding:9px 18px;font-size:15px;font-weight:600}
+.hero .social a{background:rgba(255,255,255,.08);border:1px solid rgba(227,192,122,.55)}
+.social a:hover,.badges a:hover{opacity:.88}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;max-width:1080px;margin:0 auto;padding:40px 22px 60px}
+.card{background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--creme2);text-decoration:none;color:inherit;display:block}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card div{padding:18px 20px}
+.card h2{font-family:'Cormorant Garamond',serif;font-size:28px;line-height:1.15;color:var(--vert);margin:6px 0 8px}
+.card p{margin:0;color:var(--gris);font-size:16px}
+.card span{font-size:13px;color:var(--or2);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+footer{background:var(--vert);color:rgba(255,255,255,.75);font-size:15px}
+footer .in{max-width:1180px;margin:0 auto;padding:36px 22px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:24px}
+footer b{color:#fff;display:block;margin-bottom:8px}
+footer a{color:var(--or);text-decoration:none;display:block;margin:4px 0}
+footer .copy{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;font-size:13px}
+@media (max-width:760px){
+ body{font-size:17px}
+ .top nav a:not(.cta){display:none}
+ .brand span{font-size:17px;white-space:nowrap;letter-spacing:.1em}
+ .brand img{width:36px;height:36px}
+ .top nav a.cta{padding:8px 14px;font-size:14px;white-space:nowrap}
+ .top .in{padding:10px 14px}
+ .cover img{margin-bottom:-50px;border-radius:16px}
+ .wrap{padding-top:80px}
+ .famille{grid-template-columns:1fr}
+ .appli{grid-template-columns:1fr;text-align:center}
+ .appli img{max-width:220px;margin:0 auto}
+ .badges{justify-content:center}
+ footer .in{grid-template-columns:repeat(3,1fr)}
+ footer .in>div:first-child{grid-column:1/-1}
+}
